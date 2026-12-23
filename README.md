@@ -112,7 +112,7 @@ The lab goes further than just turning redistribution on. It shows how the **see
                                   Router2 = ASBR  (EIGRP ⇄ RIP + static)
 ```
 
-> 📷 Add your screenshot: `![Topology](images/topology.png)`
+![Topology](images/topology.png)
 
 > 📝 **Naming note:** the Packet Tracer icons are *Router0 / Router1 / Router2*, while the CLI prompts in the screenshots show **R2** (Router1) and **R3** (Router2).
 
@@ -488,6 +488,34 @@ Pointing a prefix at `Null0` creates a **blackhole/summary anchor**: the router 
 | 6 | **EIGRP Redistribution (RIP + Static)** ◄── *you are here* |
 
 `EIGRP` · `Redistribution` · `RIPv2` · `Static Routes` · `ASBR` · `Seed Metric` · `External Routes` · `Route Priority`
+
+---
+
+## 📸 Screenshots
+
+**Redistribute RIP metric help**
+
+![Redistribute RIP metric help](images/01-redistribute-rip-metric-help.png)
+
+**Router1 static no metric**
+
+![Router1 static no metric](images/02-router1-static-no-metric.png)
+
+**Redistribute static metric**
+
+![Redistribute static metric](images/03-redistribute-static-metric.png)
+
+**Router1 all metrics equal**
+
+![Router1 all metrics equal](images/04-router1-all-metrics-equal.png)
+
+**Redistribute RIP metric 5**
+
+![Redistribute RIP metric 5](images/05-redistribute-rip-metric-5.png)
+
+**Router1 RIP priority**
+
+![Router1 RIP priority](images/06-router1-rip-priority.png)
 
 ---
 
